@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="verify_toy">ನಿಮ್ಮ ಆಟಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ</string>
+
+    <string name="how_made">ಹೇಗೆ ತಯಾರಿಸಲಾಗುತ್ತದೆ</string>
+
+    <string name="meet_maker">ಕಲಾವಿದರನ್ನು ಭೇಟಿ ಮಾಡಿ</string>
+
+    <string name="toy_catalog">ಆಟಿಕೆಗಳ ಪಟ್ಟಿ</string>
+
+</resources>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="How Its Made"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#D84315"
+            android:paddingBottom="20dp"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:src="@drawable/craft"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Channapatna toys are handcrafted wooden toys from Karnataka, India. This traditional art form dates back over 200 years and is protected under the Geographical Indication (GI) tag."
+            android:textSize="18sp"
+            android:paddingTop="16dp"
+            android:lineSpacingExtra="6dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hale Wood Process"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#BF360C"
+            android:paddingTop="24dp"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:src="@drawable/lac"
+            android:scaleType="centerCrop"
+            android:paddingTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Artisans mainly use Hale wood (Wrightia tinctoria), a soft and eco-friendly wood ideal for handcrafted toys. Natural lac dyes are applied while spinning the wood on a lathe machine."
+            android:textSize="18sp"
+            android:paddingTop="16dp"
+            android:lineSpacingExtra="6dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="These toys are safe, non-toxic, sustainable, and support local artisan families. Every toy carries a story of craftsmanship and heritage."
+            android:textSize="18sp"
+            android:textStyle="italic"
+            android:textColor="#2E7D32"
+            android:paddingTop="24dp"
+            android:paddingBottom="30dp"
+            android:lineSpacingExtra="6dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

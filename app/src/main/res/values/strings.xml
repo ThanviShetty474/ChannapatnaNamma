@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Channapatna Namma</string>
+
+    <string name="verify_toy">Verify My Toy</string>
+
+    <string name="how_made">How Its Made</string>
+
+    <string name="meet_maker">Meet The Maker</string>
+
+    <string name="toy_catalog">Toy Catalog</string>
+
+</resources>
